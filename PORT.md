@@ -69,7 +69,9 @@ Error: `Your Origin token is not scoped for nebulaaudio/madgrad. This is a limit
 
 The same command without `-R`, from this clone, returned the same error and exit code.
 
-VERIFIED after that failure: Origin still reports `mirror.status = inbound`, `mirror.source = github`, visibility `private`, default branch `main`. Nothing was synced toward GitHub.
+VERIFIED after that failure, and before the branch push: Origin still reported `mirror.status = inbound`, `mirror.source = github`, visibility `private`, default branch `main`.
+
+`git push -u origin rust-port` was then accepted by Origin. The server printed a GitHub URL for opening a pull request. No pull request was opened. VERIFIED by a read-only branch list after the push: `loganjamesbailey/madgrad` branch `rust-port` points at the same commit as Origin, and `main` there is still `d0077821a1597388132bc2b7be60eb6c410cdce4`. This agent did not run a GitHub push, delete, or rewrite. The inbound mirror was still attached, and the Origin push showed up on that GitHub fork.
 
 ## License
 
