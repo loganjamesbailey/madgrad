@@ -1,0 +1,11 @@
+[package]
+name = "madgrad"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+description = "Rust port of the JAX MADGRAD update rule (Defazio and Jelassi, arXiv:2101.11075)"
+authors = ["Steven Atkinson"]
+readme = "PORT.md"
+
+[dependencies]
